@@ -1,0 +1,12 @@
+[project]
+name = "Decentralized-pharmaceutical-collaboration"
+authors = []
+telemetry = false
+cache_dir = "./.cache"
+
+[contracts.drug-development-coordinator]
+path = "contracts/drug-development-coordinator.clar"
+
+[repl.analysis]
+passes = ["check_checker"]
+check_checker = { trusted_sender = false, trusted_caller = false, callee_filter = false }
